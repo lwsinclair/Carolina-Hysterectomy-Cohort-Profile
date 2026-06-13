@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_chc_cohort_profile",
+  "source_file": "Job00_cohort_profile_sas_code.sas.sas",
+  "source_blob_sha": "9545189a7ed8d1db4002b037c26180eed93cf19d",
+  "source_commit": "8721d967db75b40722b108ab6d40e6b8225b1962",
+  "tier": "mock_data",
+  "notes": "Carolina Hysterectomy Cohort profile program: subsets the analytic cohort (aim1_2_sample=1), derives payor groups, recodes marital status, flags academic hospitals, then runs PROC FREQ (one-way + demographic crosstabs by payor), PROC SORT, and PROC MEANS (median/min/max age by payor). The upstream libname (ZHcheck) and %inc 'hyst_redcapformat.sas' point at protected patient-level data not in the repo; autoexec.sas supplies a 20-row synthetic stand-in dataset matching the exact column names/types/category labels the script reads, and OBS=100. The libname path and %inc lines were removed; the insurance-category and hospital-site IN() lists keep the author's original structure. Derivation logic, PROC options, BY processing, and output semantics are unchanged. Runs ok/exit 0; output deterministic across repeated POSTs."
+}

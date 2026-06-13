@@ -1,0 +1,49 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: Library ZHCHECK assigned path=..
+NOTE: DATA ZHcheck.hyst_master_jm
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote ZHcheck.hyst_master_jm (20 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA ZH_payor_Check
+
+
+NOTE: Read 20 rows from ZHcheck.hyst_master_jm.
+NOTE: Wrote ZH_payor_Check (19 rows, 18 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_insurance_modified.spec.json
+NOTE: ODS plot written: freq_payorgrp.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_mosaic_race_six_level_payorgrp.spec.json
+NOTE: ODS plot written: freq_mosaic_marital_status_payorgrp.spec.json
+NOTE: ODS plot written: freq_mosaic_cdwh_hosp_id_payorgrp.spec.json
+NOTE: ODS plot written: freq_mosaic_county_urban_surgery_payorgrp.spec.json
+NOTE: ODS plot written: freq_mosaic_c_dx_anemia_c_dx_endometriosis.spec.json
+NOTE: ODS plot written: freq_mosaic_c_dx_endometriosis_c_dx_fibroids.spec.json
+NOTE: ODS plot written: freq_mosaic_c_dx_fibroids_c_dx_menorrhagia.spec.json
+NOTE: ODS plot written: freq_mosaic_c_dx_menorrhagia_c_dx_pain.spec.json
+NOTE: ODS plot written: freq_mosaic_c_dx_pain_payorgrp.spec.json
+NOTE: ODS plot written: freq_mosaic_r_plan_dysmenorrhea_r_plan_menorrhagia.spec.json
+NOTE: ODS plot written: freq_mosaic_r_plan_menorrhagia_r_plan_aub.spec.json
+NOTE: ODS plot written: freq_mosaic_r_plan_aub_r_plan_fibroids.spec.json
+NOTE: ODS plot written: freq_mosaic_r_plan_fibroids_payorgrp.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC SORT data=ZH_payor_Check
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 19 rows from ZH_payor_Check.
+NOTE: Wrote bypayor (19 rows, 18 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
